@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.olivierguntern.medprev",
+      "sha256_cert_fingerprints": [
+        "1E:B8:A8:FC:0A:B7:23:C2:CC:1A:08:22:59:AB:C7:93:95:F9:9B:E1:C8:5B:0F:2B:90:89:55:8F:BB:9E:0F:ED"
+      ]
+    }
+  }
+]
